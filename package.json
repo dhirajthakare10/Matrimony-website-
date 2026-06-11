@@ -1,0 +1,17 @@
+{
+  "name": "marathi-matrimony-portal",
+  "version": "1.0.0",
+  "description": "Production-ready Marathi Matrimony Web Application",
+  "main": "server/server.js",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "start": "node server/server.js",
+    "client-install": "npm install --prefix client",
+    "server-install": "npm install --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
